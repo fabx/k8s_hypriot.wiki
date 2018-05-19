@@ -10,4 +10,4 @@ Other setups.
 
 Buy list.
 
-[Routeur.](https://www.amazon.fr/GL-AR750-bi-bande-pré-installé-Ladaptateur-dalimentation/dp/B07712LKJM/ref=sr_1_1?s=computers&ie=UTF8&qid=1526763527&sr=1-1&keywords=GL.iNet+GL-AR750)
+[Routeur GL.iNet GL-AR750.](https://www.amazon.fr/GL-AR750-bi-bande-pré-installé-Ladaptateur-dalimentation/dp/B07712LKJM/ref=sr_1_1?s=computers&ie=UTF8&qid=1526763527&sr=1-1&keywords=GL.iNet+GL-AR750)
