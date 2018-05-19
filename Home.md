@@ -1,6 +1,8 @@
 Welcome to the k8s_hypriot wiki!
 
-[https://blog.hypriot.com](Blog Hypriot)
+
+
+[Blog Hypriot](https://blog.hypriot.com)
 
 Other setups.
 
